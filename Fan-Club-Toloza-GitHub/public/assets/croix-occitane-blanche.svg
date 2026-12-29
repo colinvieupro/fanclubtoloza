@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(100 100)">
+<path d="M0-12V-76 M0 12V76 M-12 0H-76 M12 0H76 M-9-9L-55-55 M9 9L55 55 M9-9L55-55 M-9 9L-55 55"/>
+<path d="M0-12L-17-35 M0-12L17-35 M0 12L-17 35 M0 12L17 35 M-12 0L-35-17 M-12 0L-35 17 M12 0L35-17 M12 0L35 17"/>
+<g fill="#fff" stroke="none">
+<circle cx="0" cy="-82" r="9"/><circle cx="41" cy="-71" r="9"/><circle cx="71" cy="-41" r="9"/><circle cx="82" cy="0" r="9"/><circle cx="71" cy="41" r="9"/><circle cx="41" cy="71" r="9"/><circle cx="0" cy="82" r="9"/><circle cx="-41" cy="71" r="9"/><circle cx="-71" cy="41" r="9"/><circle cx="-82" cy="0" r="9"/><circle cx="-71" cy="-41" r="9"/><circle cx="-41" cy="-71" r="9"/>
+</g></g></svg>
